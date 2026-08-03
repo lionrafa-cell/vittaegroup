@@ -1,0 +1,18 @@
+{
+  "name": "@vittae/capital",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Vittae Capital — recuperação de crédito para clínicas.",
+  "type": "module",
+  "main": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "node src/main.ts",
+    "test": "node --test test/*.test.ts"
+  }
+}
